@@ -1,0 +1,24 @@
+# Python environments and generated files
+.venv/
+venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Large training data and duplicated model artifacts
+ML_Model/dataset/
+ML_Model/output/
+ML_Model/models/
+
+# Generated reports and temporary files
+Backend/CyberShield_Report.pdf
+*.log

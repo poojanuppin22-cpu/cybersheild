@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  min-width:320px;
+  background:
+    radial-gradient(circle at 75% 0%, rgba(37, 99, 235, .13), transparent 28rem),
+    radial-gradient(circle at 8% 90%, rgba(6, 182, 212, .09), transparent 26rem),
+    #070b18;
+  color:white;
+  font-family:Inter, sans-serif;
+  overflow-x:hidden;
+}
+
+button, input { font: inherit; }
+
+::selection { background: #2563eb; color: white; }
+
+.app-main::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  opacity: .35;
+  background-image: linear-gradient(rgba(148, 163, 184, .035) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 163, 184, .035) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: linear-gradient(to bottom, black, transparent 78%);
+}
+
+.aurora-orb { position: absolute; border-radius: 9999px; filter: blur(70px); opacity: .18; animation: float 12s ease-in-out infinite; }
+.aurora-orb-one { top: 3rem; right: 10%; width: 18rem; height: 18rem; background: #2563eb; }
+.aurora-orb-two { top: 48%; right: 35%; width: 14rem; height: 14rem; background: #0891b2; animation-delay: -5s; }
+
+@keyframes float { 50% { transform: translate3d(0, 26px, 0) scale(1.08); } }
